@@ -1,0 +1,11 @@
+/.agent
+/.claude
+/alphaearth-workspace
+/execution_plan.md
+/global_0.1_degree_representation
+/global_0.1_degree_tiff_all
+/s2_tile_q1.tif
+/s2_tile_q2.tif
+/scripts
+/task.md
+/terratorch-workspace
